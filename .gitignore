@@ -1,11 +1,10 @@
-.venv/
-__pycache__/
-*.pyc
-photos/
+# Environment variables
+.env
+.env.*
+!.env.example
 
-# Local payment credentials
-razorpay_config.py
-
-downloads/
-
-cloud_config.py
+# Sensitive credentials
+*.pem
+*.key
+credentials.json
+service-account*.json
