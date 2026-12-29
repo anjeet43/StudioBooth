@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+photos/
+
+# Local payment credentials
+razorpay_config.py
+
+downloads/
+
+cloud_config.py

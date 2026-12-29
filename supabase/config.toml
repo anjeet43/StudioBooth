@@ -1,0 +1,4 @@
+project_id = "ahouba-studio-booth"
+
+[functions.booth-expire-downloads]
+verify_jwt = true
